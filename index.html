@@ -314,6 +314,26 @@ footer{position:absolute;bottom:calc(13px + env(safe-area-inset-bottom));left:0;
 html[data-theme=dark] #importBar::-webkit-progress-value{background:#15815a}
 html[data-theme=dark] #importBar::-moz-progress-bar{background:#15815a}
 @media(prefers-reduced-motion:reduce){#importBar::-webkit-progress-value{transition:none}}
+
+@media(max-width:740px){
+ body main{gap:clamp(18px,2.8svh,30px);padding-inline:5.5%}
+ .machine{width:min(78vw,37svh,375px);flex:none}
+ .backcase{width:min(137.383%,89vw,460px)}
+ .rear .machine{width:min(89vw,50.83svh,460px);aspect-ratio:1470/1070}
+ .rear .backcase{width:100%}
+ main>section{display:flex;flex-direction:column;min-width:0}
+ section>.meter-bay{margin:0}
+ section>.record{order:1;margin:12px 0 0;padding:0;border:0}
+ section>.meter-line{order:2;min-height:0;margin-top:5px}
+ section>.actions{order:3;margin-top:14px}
+ section>.queue-dock{order:4}
+ .record h1{font-size:clamp(21px,5.85vw,26px)}
+ .record div{line-height:1.3}
+ .record #artist:not(:empty),.record #artist:empty+#album:not(:empty){margin-top:3px}
+ #artist{font-size:16px}
+ #album{font-size:14px}
+ section .wave{margin:9px 0 4px}
+}
 </style>
 <div class="tools">
 <button id="volSwitch" aria-controls="volPanel" aria-expanded="false" title="Volume" aria-label="Volume"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="sound" d="M16 9q3 3 0 6M19 5q6 7 0 14"/></svg></button>
