@@ -8,9 +8,8 @@ Giữ các tệp trong cùng thư mục rồi mở `index.html` bằng trình du
 | --- | --- |
 | `index.html` | Bố cục, các nút và đồ họa SVG tương tác |
 | `styles.css` | Màu sắc, kích thước, hiệu ứng và bố cục di động |
-| `front.png`, `back.png`, `meter.png` | Hình hai mặt máy và nền đồng hồ VU |
+| `front.png`, `back.png`, `meter.png` | Mặt trước đã render sẵn (1605 × 2205), mặt sau và nền đồng hồ VU |
 | `theme.js` | Áp dụng giao diện sáng hoặc tối khi mở trang |
-| `display.js` | Căn hình mặt máy theo kích thước hiển thị |
 | `metadata.js` | Đọc tên bài hát, ca sĩ và album |
 | `player.js` | Phát, dừng, tua, âm thanh nút bấm, nhập nhạc và danh sách phát |
 | `meters.js` | Phân tích tín hiệu âm thanh và hiển thị VU, VFD |
